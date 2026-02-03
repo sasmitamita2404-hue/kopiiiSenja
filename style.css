@@ -1,0 +1,207 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #222;
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+}
+
+/* BANNER */
+.banner {
+  background: #4f46e5;
+  color: white;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #4f46e5;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* PROMO */
+.promo {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.promo-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  width: 220px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-body button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* CONTACT */
+.contact {
+  background: #222;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #222;
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+}
+
+/* BANNER */
+.banner {
+  background: #4f46e5;
+  color: white;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #4f46e5;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* PROMO */
+.promo {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.promo-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  width: 220px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-body button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* CONTACT */
+.contact {
+  background: #222;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
